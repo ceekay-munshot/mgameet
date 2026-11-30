@@ -13262,5 +13262,13 @@
     "industry": "Consumer Durables",
     "sub_industry": "Leather And Leather Products",
     "_tries": 1
+  },
+  "https://www.screener.in/company/HEGRAPHITE/": {
+    "company": "HEG",
+    "ticker": "HEGRAPHITE",
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Electrodes & Refractories",
+    "_tries": 1
   }
 }
