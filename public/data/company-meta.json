@@ -13270,5 +13270,45 @@
     "industry": "Industrial Products",
     "sub_industry": "Electrodes & Refractories",
     "_tries": 1
+  },
+  "https://www.screener.in/company/544954/": {
+    "company": "Roopa Screen",
+    "ticker": null,
+    "sector": null,
+    "industry": "Industrial Manufacturing",
+    "sub_industry": "Industrial Products",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/BAYERCROP/": {
+    "company": "Bayer Crop Sci.",
+    "ticker": "BAYERCROP",
+    "sector": null,
+    "industry": "Fertilizers & Agrochemicals",
+    "sub_industry": "Pesticides & Agrochemicals",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/BEML/consolidated/": {
+    "company": "BEML Ltd",
+    "ticker": "BEML",
+    "sector": null,
+    "industry": "Agricultural, Commercial & Construction Vehicles",
+    "sub_industry": "Construction Vehicles",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/BELLACASA/": {
+    "company": "Bella Casa Fashi",
+    "ticker": "BELLACASA",
+    "sector": null,
+    "industry": "Textiles & Apparels",
+    "sub_industry": "Garments & Apparels",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/505504/": {
+    "company": "GHV Infra",
+    "ticker": "505504",
+    "sector": null,
+    "industry": "Construction",
+    "sub_industry": "Civil Construction",
+    "_tries": 1
   }
 }
