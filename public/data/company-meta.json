@@ -13310,5 +13310,29 @@
     "industry": "Construction",
     "sub_industry": "Civil Construction",
     "_tries": 1
+  },
+  "https://www.screener.in/company/DEEPAKNTR/consolidated/": {
+    "company": "Deepak Nitrite",
+    "ticker": "DEEPAKNTR",
+    "sector": null,
+    "industry": "Chemicals & Petrochemicals",
+    "sub_industry": "Specialty Chemicals",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/JUBLCPL/consolidated/": {
+    "company": "Jubilant Agri",
+    "ticker": "JUBLCPL",
+    "sector": null,
+    "industry": "Chemicals & Petrochemicals",
+    "sub_industry": "Specialty Chemicals",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/VALIANTORG/": {
+    "company": "Valiant Organics",
+    "ticker": "VALIANTORG",
+    "sector": null,
+    "industry": "Chemicals & Petrochemicals",
+    "sub_industry": "Specialty Chemicals",
+    "_tries": 1
   }
 }
