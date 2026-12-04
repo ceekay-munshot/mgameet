@@ -13334,5 +13334,37 @@
     "industry": "Chemicals & Petrochemicals",
     "sub_industry": "Specialty Chemicals",
     "_tries": 1
+  },
+  "https://www.screener.in/company/NITCO/consolidated/": {
+    "company": "Nitco",
+    "ticker": "NITCO",
+    "sector": null,
+    "industry": "Consumer Durables",
+    "sub_industry": "Ceramics",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/CENTRUM/consolidated/": {
+    "company": "Centrum Capital",
+    "ticker": "CENTRUM",
+    "sector": null,
+    "industry": "Finance",
+    "sub_industry": "Other Financial Services",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MINDSPACE/consolidated/": {
+    "company": "Mindspace Busine",
+    "ticker": "MINDSPACE",
+    "sector": null,
+    "industry": "Realty",
+    "sub_industry": "Real Estate Investment Trusts (REITs)",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/544932/consolidated/": {
+    "company": "Quanto Agroworld",
+    "ticker": null,
+    "sector": null,
+    "industry": "Leisure Services",
+    "sub_industry": "Wellness",
+    "_tries": 1
   }
 }
