@@ -13366,5 +13366,29 @@
     "industry": "Leisure Services",
     "sub_industry": "Wellness",
     "_tries": 1
+  },
+  "https://www.screener.in/company/CRYSTALCP/consolidated/": {
+    "company": "Crystal Crop",
+    "ticker": "CRYSTALCP",
+    "sector": null,
+    "industry": "Fertilizers & Agrochemicals",
+    "sub_industry": "Pesticides & Agrochemicals",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/543782/": {
+    "company": "Sealmatic India",
+    "ticker": null,
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Other Industrial Products",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MITSU/": {
+    "company": "Mitsu Chem Plast",
+    "ticker": "MITSU",
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Packaging",
+    "_tries": 1
   }
 }
