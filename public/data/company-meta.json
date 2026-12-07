@@ -13390,5 +13390,21 @@
     "industry": "Industrial Products",
     "sub_industry": "Packaging",
     "_tries": 1
+  },
+  "https://www.screener.in/company/544425/": {
+    "company": "AJC Jewel",
+    "ticker": null,
+    "sector": null,
+    "industry": "Consumer Durables",
+    "sub_industry": "Gems, Jewellery And Watches",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/3MINDIA/": {
+    "company": "3M India",
+    "ticker": "523395",
+    "sector": null,
+    "industry": "Diversified",
+    "sub_industry": null,
+    "_tries": 1
   }
 }
