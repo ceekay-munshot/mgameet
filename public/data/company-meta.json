@@ -13406,5 +13406,29 @@
     "industry": "Diversified",
     "sub_industry": null,
     "_tries": 1
+  },
+  "https://www.screener.in/company/544971/": {
+    "company": "Vans Electroengineerings",
+    "ticker": null,
+    "sector": null,
+    "industry": "Electrical Equipment",
+    "sub_industry": "Heavy Electrical Equipment",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/DHRUV/": {
+    "company": "Dhruv Consultanc",
+    "ticker": "DHRUV",
+    "sector": null,
+    "industry": "Commercial Services & Supplies",
+    "sub_industry": "Consulting Services",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MANIKA/consolidated/": {
+    "company": "Manika Plastech",
+    "ticker": "MANIKA",
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Plastic Products - Industrial",
+    "_tries": 1
   }
 }

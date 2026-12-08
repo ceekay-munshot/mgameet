@@ -1172,47 +1172,6 @@
       }
     ]
   },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d8892c9a-50c9-43f4-816a-063a2e07f5a7-pdf": {
-    "announced_at": "2026-11-09",
-    "company": "Arvind Ltd",
-    "company_url": "https://www.screener.in/company/ARVIND/consolidated/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Investor meet",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d8892c9a-50c9-43f4-816a-063a2e07f5a7.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-16",
-        "event_time": null,
-        "event_type": "Conference",
-        "mode": "In-person",
-        "counterparty": "Avendus Spark Conference",
-        "venue": "Mumbai"
-      },
-      {
-        "event_date": "2026-12-01",
-        "event_time": null,
-        "event_type": "Investor Meet",
-        "mode": "In-person",
-        "counterparty": null,
-        "venue": "London and Edinburgh"
-      },
-      {
-        "event_date": "2026-12-02",
-        "event_time": null,
-        "event_type": "Investor Meet",
-        "mode": "In-person",
-        "counterparty": null,
-        "venue": "London and Edinburgh"
-      },
-      {
-        "event_date": "2026-12-04",
-        "event_time": null,
-        "event_type": "Investor Meet",
-        "mode": "In-person",
-        "counterparty": null,
-        "venue": "London and Edinburgh"
-      }
-    ]
-  },
   "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-af5bfef6-9b57-4e9b-886f-83b4b982426a-pdf": {
     "announced_at": "2026-11-10",
     "company": "Muthoot Microfin",
@@ -1355,96 +1314,6 @@
       }
     ]
   },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-c31dc12f-56a8-45ae-adb3-2c931a3ae066-pdf": {
-    "announced_at": "2026-11-16",
-    "company": "HDB FINANC SER",
-    "company_url": "https://www.screener.in/company/HDBFS/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Analyst meet",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c31dc12f-56a8-45ae-adb3-2c931a3ae066.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-24",
-        "event_time": null,
-        "event_type": "Group Meeting",
-        "mode": "Virtual",
-        "counterparty": "BofA Securities",
-        "venue": null
-      },
-      {
-        "event_date": "2026-12-01",
-        "event_time": null,
-        "event_type": "Group Meeting",
-        "mode": "In-person",
-        "counterparty": "BofA Securities",
-        "venue": "Namakkal & Coimbatore"
-      },
-      {
-        "event_date": "2026-12-02",
-        "event_time": null,
-        "event_type": "Group Meeting",
-        "mode": "In-person",
-        "counterparty": "BofA Securities",
-        "venue": "Namakkal & Coimbatore"
-      },
-      {
-        "event_date": "2026-12-03",
-        "event_time": null,
-        "event_type": "Group Meeting",
-        "mode": "In-person",
-        "counterparty": "ICICI Securities",
-        "venue": "Jaipur"
-      },
-      {
-        "event_date": "2026-12-04",
-        "event_time": null,
-        "event_type": "Group Meeting",
-        "mode": "In-person",
-        "counterparty": "ICICI Securities",
-        "venue": "Jaipur"
-      }
-    ]
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-68f10113-f839-4891-994e-312e5df5ebf0-pdf": {
-    "announced_at": "2026-11-17",
-    "company": "Trent",
-    "company_url": "https://www.screener.in/company/TRENT/consolidated/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of schedule of Analyst / Institutional Investors Meetings",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68f10113-f839-4891-994e-312e5df5ebf0.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-25",
-        "event_time": null,
-        "event_type": "One-on-One",
-        "mode": null,
-        "counterparty": "Northcape Capital, Australia (Jefferies)",
-        "venue": null
-      },
-      {
-        "event_date": "2026-11-26",
-        "event_time": null,
-        "event_type": "One-on-One",
-        "mode": null,
-        "counterparty": "JP Morgan Asset Management, Hong Kong",
-        "venue": null
-      },
-      {
-        "event_date": "2026-11-30",
-        "event_time": null,
-        "event_type": "One-on-One",
-        "mode": null,
-        "counterparty": "Bernstein",
-        "venue": null
-      },
-      {
-        "event_date": "2026-12-04",
-        "event_time": null,
-        "event_type": "One-on-One",
-        "mode": null,
-        "counterparty": "Wellington Management",
-        "venue": null
-      }
-    ]
-  },
   "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-e99a3d72-d5ad-4780-babf-d35cc6b52d2e-pdf": {
     "announced_at": "2026-11-16",
     "company": "Sheela Foam",
@@ -1501,40 +1370,6 @@
         "mode": null,
         "counterparty": null,
         "venue": null
-      }
-    ]
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-71227d8d-2cf1-41ea-ade3-75b4377bb45c-pdf": {
-    "announced_at": "2026-11-18",
-    "company": "Transrail Light",
-    "company_url": "https://www.screener.in/company/TRANSRAILL/consolidated/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 35m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Plant Visit",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=71227d8d-2cf1-41ea-ade3-75b4377bb45c.pdf",
-    "events": [
-      {
-        "event_date": "2026-12-04",
-        "event_time": null,
-        "event_type": "Plant Visit",
-        "mode": "In-person",
-        "counterparty": null,
-        "venue": "Nagpur Deoli facility"
-      }
-    ]
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a762d9ee-c168-4c60-98d9-1e37071a798a-pdf": {
-    "announced_at": "2026-11-17",
-    "company": "Timex Group",
-    "company_url": "https://www.screener.in/company/TIMEX/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find attached herewith the details of Investor/Analyst Meet",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a762d9ee-c168-4c60-98d9-1e37071a798a.pdf",
-    "events": [
-      {
-        "event_date": "2026-12-04",
-        "event_time": "17:00",
-        "event_type": "One-on-One",
-        "mode": "Virtual",
-        "counterparty": "Invesco Mutual Fund",
-        "venue": "Virtual Teams call"
       }
     ]
   },
@@ -2584,57 +2419,6 @@
     "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 7h ago Announcement under Regulation 30 (LODR)-Investor Presentation Investors Presentation Tata Steel to acquire majority stake in APL Apollo; APL to buy",
     "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1653e7b2-bd72-4f1d-8d97-c5527c508fe7.pdf",
     "events": []
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3815aee9-e150-4aee-9b10-7a91ab078881-pdf": {
-    "announced_at": "2026-11-22",
-    "company": "Aether Industri.",
-    "company_url": "https://www.screener.in/company/AETHER/consolidated/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation In accordance with Reg. 30 of the SEBI (Listing Obligations and",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3815aee9-e150-4aee-9b10-7a91ab078881.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-25",
-        "event_time": null,
-        "event_type": "One-on-One",
-        "mode": "In-person",
-        "counterparty": "Antifragile Thinking",
-        "venue": "Company premises"
-      }
-    ]
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8691444a-6bb3-4767-88b0-81a128e39f16-pdf": {
-    "announced_at": "2026-11-22",
-    "company": "United Foodbrands",
-    "company_url": "https://www.screener.in/company/UFBL/consolidated/",
-    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst or Investors'' Meet / Conference",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8691444a-6bb3-4767-88b0-81a128e39f16.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-26",
-        "event_time": null,
-        "event_type": "Conference",
-        "mode": "In-person",
-        "counterparty": "Kotak Midcap Conference 2026",
-        "venue": "Mumbai"
-      }
-    ]
-  },
-  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d7ad5f3b-1932-46c5-a189-b5a0db0287b9-pdf": {
-    "announced_at": "2026-11-22",
-    "company": "Sammaan Capital",
-    "company_url": "https://www.screener.in/company/SAMMAANCAP/consolidated/",
-    "heading": "Intimation Of Analysts /Investor Meeting. Intimation Of Analysts /Investor Meeting. Pursuant to Regulation 30 of the SEBI (LODR) Regulations, 2015, we wish to inform the schedule of Investor",
-    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d7ad5f3b-1932-46c5-a189-b5a0db0287b9.pdf",
-    "events": [
-      {
-        "event_date": "2026-11-25",
-        "event_time": null,
-        "event_type": "Conference",
-        "mode": "In-person",
-        "counterparty": "Dam Capital: Small - Mid Cap NBFC Conference 2026",
-        "venue": null
-      }
-    ]
   },
   "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-39286985-3d30-4c7a-ae3d-9603f5a769f4-pdf": {
     "announced_at": "2026-11-24",
@@ -22427,6 +22211,2449 @@
         "mode": "Virtual",
         "counterparty": "Goldman Sachs India Consumer Forum 2026",
         "venue": "Virtual Meeting"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-1c601b36-6045-4dc5-b3d1-8f8f26a0631a-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Kanpur Plastipa.",
+    "company_url": "https://www.screener.in/company/KANPRPLA/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 4m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Plant Visit by Investors / Analysts",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1c601b36-6045-4dc5-b3d1-8f8f26a0631a.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Kanpur, Uttar Pradesh"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-937d0ebd-0c35-4420-91e3-d8b5957ce5e0-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Alicon Cast.",
+    "company_url": "https://www.screener.in/company/ALICON/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 7m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Plant Visit for Investors and Analysts. Investor-analyst",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=937d0ebd-0c35-4420-91e3-d8b5957ce5e0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Chinchwad, Pune"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-7b277fdb-8d12-4a09-b74d-f1a6260db846-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Milky Mist Dairy",
+    "company_url": "https://www.screener.in/company/MILKYMIST/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 14m ago Announcement under Regulation 30 (LODR)-Investor Presentation Submission of updated investor presentation Updated Q2 FY27 investor presentation",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7b277fdb-8d12-4a09-b74d-f1a6260db846.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-10a599b4-7255-4496-9557-6c6387481888-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "IndusInd Bank",
+    "company_url": "https://www.screener.in/company/INDUSINDBK/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 17m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find attached herewith the captioned intimation IndusInd Bank to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=10a599b4-7255-4496-9557-6c6387481888.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Citigroup Global Markets India Private Limited",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-92e19ee4-b73e-4ae7-bcd5-eece3d3c2014-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Natco Pharma",
+    "company_url": "https://www.screener.in/company/NATCOPHARM/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 29m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investor Meet intimation Natco Pharma to meet DAM Capital investors on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=92e19ee4-b73e-4ae7-bcd5-eece3d3c2014.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "10:00",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "DAM Capital",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-20fb410e-75bc-4206-831a-3803005a5474-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Diffusion Eng",
+    "company_url": "https://www.screener.in/company/DIFFNKG/consolidated/",
+    "heading": "Post -Intimation Of Plant Visit By Investors & Analysts Held On Tuesday, 8Th December 2026 30m ago Post -Intimation Of Plant Visit By Investors & Analysts Held On Tuesday, 8Th December 2026 Post Intimation of Plant Visit by Investors & Analysts",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20fb410e-75bc-4206-831a-3803005a5474.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": "Group of Analysts and Investors",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3ae619db-586e-4470-8211-0f06f8e84405-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Bank of India",
+    "company_url": "https://www.screener.in/company/BANKINDIA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 37m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Analyst/Investor meet on 08-12-2026. Bank of India held one-to-one",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ae619db-586e-4470-8211-0f06f8e84405.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Aditya Birla Sun Life AMC Ltd",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-202ea350-fa3e-429a-88b3-1cdccabbada9-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Aptech",
+    "company_url": "https://www.screener.in/company/APTECHT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 38m ago Announcement under Regulation 30 (LODR)-Investor Presentation Submission of Investor Presentation Investor presentation on Aptech's exclusive",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=202ea350-fa3e-429a-88b3-1cdccabbada9.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ee80916f-ef94-402b-9921-67ebd4ebc8f2-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Vans Electroengineerings",
+    "company_url": "https://www.screener.in/company/544971/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 39m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investors Meet Scheduled on December 16 2026 at 11:00 AM through Video",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee80916f-ef94-402b-9921-67ebd4ebc8f2.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-16",
+        "event_time": "11:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-494dc6ff-65a7-449e-863e-5482d0b355fc-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "HDB FINANC SER",
+    "company_url": "https://www.screener.in/company/HDBFS/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 54m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Analyst / Investor Meet HDB Financial to meet investors on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=494dc6ff-65a7-449e-863e-5482d0b355fc.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Citi's 2026 India Financials Tour",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-e02e681e-19dc-41e1-ab79-a463e9ac5cc0-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Elgi Equipments",
+    "company_url": "https://www.screener.in/company/ELGIEQUIP/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 57m ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of one-on-one analyst call Elgi Equipments schedules one-on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e02e681e-19dc-41e1-ab79-a463e9ac5cc0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "First State Investments, Singapore",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8b0d2028-52b8-4dfc-a0bd-c1e3e3f13127-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Ujjivan Small",
+    "company_url": "https://www.screener.in/company/UJJIVANSFB/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Investor / Analyst Meetings",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8b0d2028-52b8-4dfc-a0bd-c1e3e3f13127.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": "13:00",
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": "C - Worldwide",
+        "venue": "Bangalore"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Fortress Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "11:15",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Philip AIF",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-f5e9e768-ab7c-4fdc-bb39-8c61e67455e0-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Anthem Bioscienc",
+    "company_url": "https://www.screener.in/company/ANTHEM/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago Investors' plant visit and management meeting in Bangalore on Dec 14, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5e9e768-ab7c-4fdc-bb39-8c61e67455e0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": "Group of Investors",
+        "venue": "Bangalore"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-5c498eb3-d09a-4000-b66a-8766882c1abf-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "SJS Enterprises",
+    "company_url": "https://www.screener.in/company/SJS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Participation in Non-Deal Investor Roadshow organized by Phillip Capital",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c498eb3-d09a-4000-b66a-8766882c1abf.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "SBI MF",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Abakkus",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "ICICI Pru MF",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Goldman Sachs",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Canara Robecco",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "HDFC MF",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-fabb97cd-d37c-4f8a-b2aa-6cd5fc550562-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Central Bank",
+    "company_url": "https://www.screener.in/company/CENTRALBK/consolidated/",
+    "heading": "Outcome Of Analyst/Investor Meet Held On 08.12.2026 1h ago Outcome Of Analyst/Investor Meet Held On 08.12.2026 Outcome of Analyst/Investor Meet Held on 08.12.2026 Central Bank of India participated in Alpha",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fabb97cd-d37c-4f8a-b2aa-6cd5fc550562.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "12:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Alpha Connect: Click. Connect. Converse. organized by Share India Securities Limited",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-b87544a6-5c2d-4a2b-aae5-541696b8cfec-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "NSE",
+    "company_url": "https://www.screener.in/company/544937/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Press Release / Media Release 1h ago Announcement under Regulation 30 (LODR)-Press Release / Media Release Schedule of Analyst / Institutional Investor Meeting scheduled on December 16",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b87544a6-5c2d-4a2b-aae5-541696b8cfec.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-16",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Financial Corporate Day 2026",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3cd9e060-9c16-4851-a0d4-e62530fb67aa-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Praveg",
+    "company_url": "https://www.screener.in/company/PRAVEG/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 1h ago meeting held on December 08, 2026 Praveg intimates analysts/investors meeting outcome; Centrum Broking Conference Group Meeting held Dec 8, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3cd9e060-9c16-4851-a0d4-e62530fb67aa.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Centrum Broking Conference",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-fb6df644-d85f-4d0b-8025-d2e3ddb2c906-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Emmvee Photovol.",
+    "company_url": "https://www.screener.in/company/EMMVEE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago regarding scheduled investor meet on December 15, 2026. Management to meet investors/analysts at Market Marvel, Bengaluru on Dec 15, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fb6df644-d85f-4d0b-8025-d2e3ddb2c906.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Market Marvel | Bangalore Edition",
+        "venue": "Bengaluru"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d33cdf24-e41f-4346-b2e3-01b96c9d98c1-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Solara Active PP",
+    "company_url": "https://www.screener.in/company/SOLARAPP1/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago the Schedule of Analyst / Institutional Investor Meeting hosted by DAM Capital Advisors Limited Management to meet investors at DAM Capital Pharma",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d33cdf24-e41f-4346-b2e3-01b96c9d98c1.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "DAM Capital's Pharma & Healthcare Conference, 2026",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-1f18c383-5bcf-4015-88fe-ed21a9a75ec9-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Tata Technolog.",
+    "company_url": "https://www.screener.in/company/TATATECH/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 1h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Outcome of analyst / institutional investor meetings held on December 7",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1f18c383-5bcf-4015-88fe-ed21a9a75ec9.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": "09:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Aurigin Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "10:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Amansa Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "12:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Partners Bay",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "13:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "AIA Investment Management Pte Ltd",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "15:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Balyasny Asset Mgmt SP Pte Ltd",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "16:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "GIC",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "19:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Axis Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "09:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Millennium Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "10:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "White Oak Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "12:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Allianz Global Investors Singapore Limited",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "13:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Axis Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "15:00",
+        "event_type": "Group Meeting",
+        "mode": null,
+        "counterparty": "Amova Asset Management, Balyasny Asset Mgmt SP Pte Ltd, Jain Global LLC, Oxbow, Sundaram Offshore",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "16:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Franklin Templeton",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-36f6e641-9258-4dc7-91b6-29f4b819f368-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Samhi Hotels",
+    "company_url": "https://www.screener.in/company/SAMHI/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 1h ago Announcement under Regulation 30 (LODR)-Investor Presentation The Investor Presentation on Investor Day'' 2026/ Capital Market Day'' 2026 is enclosed",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=36f6e641-9258-4dc7-91b6-29f4b819f368.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "Investor Day",
+        "mode": null,
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8792451a-ad0e-42ca-8bb8-f0825562e7b8-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Milky Mist Dairy",
+    "company_url": "https://www.screener.in/company/MILKYMIST/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 2h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Investors/Analysts meeting organised by Nuvama",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8792451a-ad0e-42ca-8bb8-f0825562e7b8.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-17",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama Institutional Equities",
+        "venue": "Singapore"
+      },
+      {
+        "event_date": "2026-12-17",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Nuvama Institutional Equities",
+        "venue": "Singapore"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama Institutional Equities",
+        "venue": "Singapore"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Nuvama Institutional Equities",
+        "venue": "Singapore"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-e6fd6df3-84cd-40d4-8e7b-2fce8bc1ee07-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Greaves Cotton",
+    "company_url": "https://www.screener.in/company/GREAVESCOT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 8 Dec ago Announcement under Regulation 30 (LODR)-Investor Presentation Please find attached Greaves Cotton investor presentation for Share India Alpha",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e6fd6df3-84cd-40d4-8e7b-2fce8bc1ee07.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": null,
+        "counterparty": "Share India Alpha Connect",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d3dcabd0-ba90-4c77-90a0-9b894f5e1376-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Shree Refrigerat",
+    "company_url": "https://www.screener.in/company/544458/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Pursuant to the Regulation 30 of SEBI (LODR)Regulations, 2015, we wish",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d3dcabd0-ba90-4c77-90a0-9b894f5e1376.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-12",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Emerging Corporate Leaders Summit 2026",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d244f327-6e1a-4a79-8dfe-d4fca1b2f7af-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Ajmera Realty",
+    "company_url": "https://www.screener.in/company/AJMERA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/Institutional Investor Meeting under",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d244f327-6e1a-4a79-8dfe-d4fca1b2f7af.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "HSBC Securities & Capital Markets (India) Private Limited",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-cac30b48-ca00-4b3f-8765-336b524e955c-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Supriya Lifesci.",
+    "company_url": "https://www.screener.in/company/SUPRIYA/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Investor meeting is enclosed herewith. Supriya Lifescience",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cac30b48-ca00-4b3f-8765-336b524e955c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "DAM Pharma & Healthcare Conference",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-6e7bbc91-2778-4252-a309-cc42c7d7a04f-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Sonata Software",
+    "company_url": "https://www.screener.in/company/SONATSOFTW/consolidated/",
+    "heading": "Analyst Call / Investor Meet 8 Dec ago Analyst Call / Investor Meet Analyst Call / Investor Meet Sonata Software held one-on-one virtual investor meet with Haitong Securities on 8 Dec",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e7bbc91-2778-4252-a309-cc42c7d7a04f.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "12:30",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Haitong Securities India Private Limited",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-7d34f58c-3e71-44a5-985e-a9669a96f3fb-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "UPL",
+    "company_url": "https://www.screener.in/company/UPL/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 8 Dec ago Announcement under Regulation 30 (LODR)-Investor Presentation Please find enclosed letter dated December 8, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7d34f58c-3e71-44a5-985e-a9669a96f3fb.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "16:00",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": "Conference Call"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8a641d9e-ec0a-4c4d-aea3-feae3f14aa8c-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Fortis Health.",
+    "company_url": "https://www.screener.in/company/FORTIS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Relevant disclosure is attached",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a641d9e-ec0a-4c4d-aea3-feae3f14aa8c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "11:52",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-50fbb110-cfae-45c6-adc9-e91650640b75-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Gopal Snacks",
+    "company_url": "https://www.screener.in/company/GOPAL/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation As attached. Gopal Snacks to meet Edelweiss Mutual Fund on Dec 11, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50fbb110-cfae-45c6-adc9-e91650640b75.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Edelweiss Mutual Fund",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-4a879b3d-f3e7-430a-a112-667037b35639-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Tarsons Products",
+    "company_url": "https://www.screener.in/company/TARSONS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/Institutional Investor Meeting(s",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a879b3d-f3e7-430a-a112-667037b35639.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": "16:00",
+        "event_type": "Group Meeting",
+        "mode": "Virtual",
+        "counterparty": "Motilal Oswal",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a8e4fc8d-d5a8-4eaf-9c07-b570e9156ccd-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Tarsons Products",
+    "company_url": "https://www.screener.in/company/TARSONS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/Institutional Investor Meeting(s",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a8e4fc8d-d5a8-4eaf-9c07-b570e9156ccd.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "DAM Capital",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-dc2a1cca-5e82-4e79-b34b-a12b8dcc7074-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Shiprocket",
+    "company_url": "https://www.screener.in/company/SHIPROCKET/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Investors/Analysts Meet Investors/analysts meet on 15 Dec",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dc2a1cca-5e82-4e79-b34b-a12b8dcc7074.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": "16:00",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Investors/ Fund Managers",
+        "venue": "Gurugram"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-91680536-2e23-47b0-aab6-c570b2e00e9c-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Torrent Power",
+    "company_url": "https://www.screener.in/company/TORNTPOWER/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst / Investor Meeting under Reg 30 SEBI",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91680536-2e23-47b0-aab6-c570b2e00e9c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:00",
+        "event_type": "Investor Day",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-b410aa81-a55a-4205-ad7b-948d33795552-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Indiamart Inter.",
+    "company_url": "https://www.screener.in/company/INDIAMART/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Please find enclosed outcome of Analyst/Institutional investor meet/call",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b410aa81-a55a-4205-ad7b-948d33795552.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "12:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Eternalis Capital Trust",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a4cee68c-e63b-4d84-9b4a-9c7000e4405d-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Five-Star Bus.Fi",
+    "company_url": "https://www.screener.in/company/FIVESTAR/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Investor/Analyst meetings under the SEBI",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a4cee68c-e63b-4d84-9b4a-9c7000e4405d.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Millworth Capital",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ca1eb47b-5fd7-4e60-8fc5-9bdecb916847-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Orient Bell",
+    "company_url": "https://www.screener.in/company/ORIENTBELL/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation regarding Investor Meet on 11th December 2026 Orient Bell to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ca1eb47b-5fd7-4e60-8fc5-9bdecb916847.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a67854a2-0f1c-46a4-aee4-6db8bae6c1a4-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Power Mech Proj.",
+    "company_url": "https://www.screener.in/company/POWERMECH/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 8 Dec ago Announcement under Regulation 30 (LODR)-Investor Presentation Please find the attached investor presentation",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a67854a2-0f1c-46a4-aee4-6db8bae6c1a4.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-c7f89f43-1412-4bdd-be60-d726185134c8-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Novus Loyalty",
+    "company_url": "https://www.screener.in/company/544735/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago meeting is re-scheduled on 14/12/2026 Virtual investor/analyst group meeting on December 14, 2026 at 3 PM via Zoom",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c7f89f43-1412-4bdd-be60-d726185134c8.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": "15:00",
+        "event_type": "Group Meeting",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": "Zoom"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-604ac0e4-ea3d-4701-b369-c64dbc877e62-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Timken India",
+    "company_url": "https://www.screener.in/company/TIMKEN/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Bharuch Plant of the Company on Friday, 11 December, 2026. No presentation will be made nor any UPSI will be shared during the Plant visit. The",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=604ac0e4-ea3d-4701-b369-c64dbc877e62.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": "Institutional Investors",
+        "venue": "Bharuch Plant"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a16f2c67-9d31-447f-a8c1-04db48f9c26c-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Vedant Fashions",
+    "company_url": "https://www.screener.in/company/MANYAVAR/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago meet with the Institutional Investor/Analyst vide the enclosed Letter. Vedant Fashions to hold one-to-one investor/analyst meeting virtually on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a16f2c67-9d31-447f-a8c1-04db48f9c26c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-16",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-372ca9c6-c89e-4a6a-af24-9ee6a9e29497-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Star Health Insu",
+    "company_url": "https://www.screener.in/company/STARHEALTH/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation 8 Dec ago Investor Presentation dated December 08,2026. Star Health Capital Markets Day presentation: FY30 roadmap targets ~2x GWP to ~₹36,000 Cr and mid-to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=372ca9c6-c89e-4a6a-af24-9ee6a9e29497.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "11:00",
+        "event_type": "Investor Day",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-6eca8763-6c4d-4751-9d00-d9a230e26da9-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "Valiant Organics",
+    "company_url": "https://www.screener.in/company/VALIANTORG/",
+    "heading": "Postponement Of Analyst / Institutional Investors Meet 8 Dec ago 2026 analyst/institutional investor meet due to exigencies; revised schedule to be intimated",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6eca8763-6c4d-4751-9d00-d9a230e26da9.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-e63674ef-4e6d-43db-8864-d48c94b7ae80-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "RBL Bank",
+    "company_url": "https://www.screener.in/company/RBLBANK/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome RBL Bank Limited informs the exchange about Investor Meet. RBL Bank held",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e63674ef-4e6d-43db-8864-d48c94b7ae80.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Balyasny Asset Management",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-325a7b62-0f40-42e9-a973-bfd4166ed330-pdf": {
+    "announced_at": "2026-12-08",
+    "company": "GHCL",
+    "company_url": "https://www.screener.in/company/GHCL/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 8 Dec ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation for investor meeting held on December 11, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=325a7b62-0f40-42e9-a973-bfd4166ed330.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "15:00",
+        "event_type": "Group Meeting",
+        "mode": "Virtual",
+        "counterparty": "Kotak Neo",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a351ac9f-35df-4a43-999c-25058d265d85-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Jubilant Pharmo",
+    "company_url": "https://www.screener.in/company/JUBLPHARMA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Investors/ Analysts Meeting scheduled for December 11",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a351ac9f-35df-4a43-999c-25058d265d85.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8cc26487-9fb6-42b5-b049-233ed52663a0-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Bajaj Finserv",
+    "company_url": "https://www.screener.in/company/BAJAJFINSV/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Audio recording of Analyst/ Investors meet held on 07 December 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8cc26487-9fb6-42b5-b049-233ed52663a0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai, Maharashtra"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a5eef32a-7b66-4ed2-a9bc-48e5cd91fb8d-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Skyways Air Ser.",
+    "company_url": "https://www.screener.in/company/SKYWAYS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investors presentation for the Upcoming Group meeting and one-to-one meeting with",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a5eef32a-7b66-4ed2-a9bc-48e5cd91fb8d.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "10:00",
+        "event_type": "Group Meeting",
+        "mode": null,
+        "counterparty": "Analysts / Investors",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-08",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Analysts / Investors",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-91ce64ef-59a3-4c10-b9be-a23e520ad7d1-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Bajaj Housing",
+    "company_url": "https://www.screener.in/company/BAJAJHFL/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Bajaj Housing Finance Limited has informed the Exchange about link of",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91ce64ef-59a3-4c10-b9be-a23e520ad7d1.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai, Maharashtra"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-086c2408-b938-4127-83d1-5910134af87b-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Bajaj Finance",
+    "company_url": "https://www.screener.in/company/BAJFINANCE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome The audio recording of the investor call has been hosted on the website of",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=086c2408-b938-4127-83d1-5910134af87b.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai, Maharashtra"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-09f137dc-2ef1-48fc-8419-3ef0e3fe5da7-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Skyways Air Ser.",
+    "company_url": "https://www.screener.in/company/SKYWAYS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Group Meeting and One-on-One Meeting with Analysts",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=09f137dc-2ef1-48fc-8419-3ef0e3fe5da7.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Orion V investor conference",
+        "venue": "2nd Floor, Taj Santacruz, Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-11aa7a0d-c45e-4205-be9d-4308ced57841-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "One Point One",
+    "company_url": "https://www.screener.in/company/ONEPOINT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Analyst / Institutional Investors Meeting at the Centrum Orion V Investor Conference, hosted by Centrum Broking, on Wednesday, 9th December 2026 from",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=11aa7a0d-c45e-4205-be9d-4308ced57841.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-09",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Centrum Orion V Investor Conference",
+        "venue": "2nd Floor, Taj Santacruz, Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-1de6ae5b-8a1a-4fb5-b589-06aebe864afa-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Chemplast Sanmar",
+    "company_url": "https://www.screener.in/company/CHEMPLASTS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Audio Recording of Investor call Audio recording of Dec 7, 2026 investor",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1de6ae5b-8a1a-4fb5-b589-06aebe864afa.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": "21:24",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d600d33d-635f-4336-a544-320441122a67-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Punjab Natl.Bank",
+    "company_url": "https://www.screener.in/company/PNB/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Institutional Investors / Analyst Meetings with respect to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d600d33d-635f-4336-a544-320441122a67.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-14",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-dd326e5c-f4cb-4146-a7a3-c20132890efc-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Punjab Natl.Bank",
+    "company_url": "https://www.screener.in/company/PNB/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Institutional Investors / Analyst Meetings with respect to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dd326e5c-f4cb-4146-a7a3-c20132890efc.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-14",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-fcc5be29-be7d-4120-b1d2-9e44d7610b85-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Punjab Natl.Bank",
+    "company_url": "https://www.screener.in/company/PNB/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Institutional Investors / analyst Meetings with respect to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fcc5be29-be7d-4120-b1d2-9e44d7610b85.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-14",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-42bf26aa-a71c-499a-9644-659746d509fd-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Punjab Natl.Bank",
+    "company_url": "https://www.screener.in/company/PNB/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Institutional Investors / Analyst Meetings with respect to",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=42bf26aa-a71c-499a-9644-659746d509fd.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-14",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-15",
+        "event_time": "08:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Multiple Institutional Investors of Asia, Europe and Middle East",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-38c6a08d-9afb-43d6-b3e7-4e82c575e94b-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Biocon",
+    "company_url": "https://www.screener.in/company/BIOCON/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of meetings with Analyst(s) / Institutional Investor(s) Biocon",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=38c6a08d-9afb-43d6-b3e7-4e82c575e94b.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "DAM Capital Healthcare Conference 2026",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Investec Confluence",
+        "venue": "Chennai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-be878f46-50c7-45b4-9b12-6afbba2cfc84-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Bayer Crop Sci.",
+    "company_url": "https://www.screener.in/company/BAYERCROP/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome available on the website of the Company at https://www.bayer.in/en/investors/investor-presentation. Investor meet audio/video recording held on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=be878f46-50c7-45b4-9b12-6afbba2cfc84.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-fd2748e2-78a7-4afe-8d65-a10cf9c1b9f2-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Shankesh Jewellers",
+    "company_url": "https://www.screener.in/company/SHANKESH/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/Institutional Investor Meetings under",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd2748e2-78a7-4afe-8d65-a10cf9c1b9f2.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "13:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Nuvama AMC",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": "15:30",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Acacia Partners",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ee300b2a-88cd-4fdb-82b5-17b9982857fb-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Shankesh Jewellers",
+    "company_url": "https://www.screener.in/company/SHANKESH/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/ Institutional Investor Meeting under",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee300b2a-88cd-4fdb-82b5-17b9982857fb.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "13:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Nuvama AMC",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": "15:30",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Acacia Partners",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-03434375-01b1-4349-af10-076f94ee96d2-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Tips Music",
+    "company_url": "https://www.screener.in/company/TIPSMUSIC/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst / Institutional Investor Meeting Tips",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=03434375-01b1-4349-af10-076f94ee96d2.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Singapore"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Singapore"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8630fd9b-49b8-46d5-8c5c-2b006d2c4c81-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Raghav Product.",
+    "company_url": "https://www.screener.in/company/RPEL/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find attach letter regarding the same Investor/analyst meets on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8630fd9b-49b8-46d5-8c5c-2b006d2c4c81.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ed7ca231-69ee-4390-aeda-4f7a8fc4c91f-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Dynacons Sys.",
+    "company_url": "https://www.screener.in/company/DSSL/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Please find enclosed Analysts meet presentation Analysts meet presentation: H1FY27",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed7ca231-69ee-4390-aeda-4f7a8fc4c91f.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Analyst Meet",
+        "mode": null,
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-a62c230e-f0fa-4f5b-b92b-3d789d5a82c9-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "T N Merc. Bank",
+    "company_url": "https://www.screener.in/company/TMB/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of meet Tamilnad Mercantile Bank to hold virtual analysts/investors meeting on Dec 10, 2026, 3:00–3:30 PM",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a62c230e-f0fa-4f5b-b92b-3d789d5a82c9.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "15:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-c8b156c3-710d-4591-99f5-350cac04d399-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "SBI",
+    "company_url": "https://www.screener.in/company/SBIN/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Interaction with Institutional Investors hosted by Motilal Oswal SBI held",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c8b156c3-710d-4591-99f5-350cac04d399.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "360 One WAM",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "3P Investment Managers",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Ashmore",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Axis MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Bandhan MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Birla MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "DSP MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Edelweiss MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "ENAM AMC",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Fidelity International",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Franklin Templeton",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "HDFC MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Helios Capital",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Mahindra MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Mirae MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Nippon Life",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "ICICI PRU MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "SBIMF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "UTI MF",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "IndusInd Nippon Life",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-32b47b8d-b1ad-4528-b3e4-e29d38a5758a-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Star Cement",
+    "company_url": "https://www.screener.in/company/STARCEMENT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investors Presentation Q2 FY 26-27 Star Cement filed Q2 FY27 investor presentation",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=32b47b8d-b1ad-4528-b3e4-e29d38a5758a.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-2a82793f-ff6f-4bb1-b93b-77ac6bd90c93-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Angel One",
+    "company_url": "https://www.screener.in/company/ANGELONE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Angel One Limited has informed the Exchange about Schedule of meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a82793f-ff6f-4bb1-b93b-77ac6bd90c93.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:15",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Investec Confluence Chennai",
+        "venue": "Chennai"
+      },
+      {
+        "event_date": "2026-12-17",
+        "event_time": "14:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Financials Virtual Corporate Day 2026",
+        "venue": "Virtual"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Inc. Spotlight – PhillipCapital Investor Conference",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3ff7d640-af5f-42c0-b2a7-f942284d3712-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Angel One",
+    "company_url": "https://www.screener.in/company/ANGELONE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Angel One Limited has informed the Exchange about Schedule of meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3ff7d640-af5f-42c0-b2a7-f942284d3712.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:15",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Investec Confluence Chennai",
+        "venue": "Chennai"
+      },
+      {
+        "event_date": "2026-12-17",
+        "event_time": "14:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Financials Virtual Corporate Day 2026",
+        "venue": "Virtual"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Inc. Spotlight – PhillipCapital Investor Conference",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-89ae0333-35d0-4c3a-bcd8-159dd16991aa-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Angel One",
+    "company_url": "https://www.screener.in/company/ANGELONE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Angel One Limited has informed the Exchange about Schedule of meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89ae0333-35d0-4c3a-bcd8-159dd16991aa.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:15",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Investec Confluence Chennai",
+        "venue": "Chennai"
+      },
+      {
+        "event_date": "2026-12-17",
+        "event_time": "14:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Financials Virtual Corporate Day 2026",
+        "venue": "Virtual"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Inc. Spotlight – PhillipCapital Investor Conference",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-b5e193d0-d376-4cda-b4c9-8608fa2ca4bd-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Angel One",
+    "company_url": "https://www.screener.in/company/ANGELONE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Angel One Limited has informed the Exchange about Schedule of meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5e193d0-d376-4cda-b4c9-8608fa2ca4bd.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "08:15",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Nuvama",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Investec Confluence Chennai",
+        "venue": "Chennai"
+      },
+      {
+        "event_date": "2026-12-17",
+        "event_time": "14:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Financials Virtual Corporate Day 2026",
+        "venue": "Virtual"
+      },
+      {
+        "event_date": "2026-12-18",
+        "event_time": "10:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Inc. Spotlight – PhillipCapital Investor Conference",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d967665c-eb45-491c-ab80-5e96fb2b452c-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "J.G.Chemicals",
+    "company_url": "https://www.screener.in/company/JGCHEM/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation about Investor Meet on 10th December 2026 Investor/analyst",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d967665c-eb45-491c-ab80-5e96fb2b452c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Genuity Capital",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-2a915c7e-d691-4ccd-b5a7-2f9b116328d6-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "CARE Ratings",
+    "company_url": "https://www.screener.in/company/CARERATING/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Investor Meet Analyst/institutional investor meet with C",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a915c7e-d691-4ccd-b5a7-2f9b116328d6.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "12:30",
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": "C&S Investment Managers",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-e706afa7-20b7-44e7-bd10-935b0df909a3-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Dixon Technolog.",
+    "company_url": "https://www.screener.in/company/DIXON/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome the Company's Officials had Meeting(s) with the analyst(s)/advisor(s)/investor(s) of various funds as specified herein. Dixon Technologies to meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Matthews Asia",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-07",
+        "event_time": "14:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Balyasny AM",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d6148b81-8adc-43d3-af3e-7dc5ee3097cd-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Vikran Engg.",
+    "company_url": "https://www.screener.in/company/VIKRAN/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investor Presentation for the Investor/Analyst Meet scheduled to be held on 8th",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d6148b81-8adc-43d3-af3e-7dc5ee3097cd.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Ahmedabad"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ce87ac1b-908a-445f-9dcb-9aec8be2db74-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Deepak Fertilis.",
+    "company_url": "https://www.screener.in/company/DEEPAKFERT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst / Investor Meeting under Regulation 30",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ce87ac1b-908a-445f-9dcb-9aec8be2db74.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Churchgate Partners",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": "Churchgate Partners",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-f0f4245b-4685-40ec-a8eb-47d816fc1f78-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "SPR Auto Technologies",
+    "company_url": "https://www.screener.in/company/SHRIPISTON/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Details as per the attachment enclosed Analyst meets with Blackrock and",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0f4245b-4685-40ec-a8eb-47d816fc1f78.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "12:00",
+        "event_type": "One-on-One",
+        "mode": "Hybrid",
+        "counterparty": "Blackrock",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": "16:30",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Premji Invest",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-1c772722-62e2-4ab8-8f56-26ba5883a77a-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Mitsu Chem Plast",
+    "company_url": "https://www.screener.in/company/MITSU/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find enclosed herewith the Intimation for the Analyst/Investor",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1c772722-62e2-4ab8-8f56-26ba5883a77a.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": "Abakkus Asset Manager",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3afd4537-72e6-4bf9-b026-b1905d51bc63-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Bai-Kakaji Poly.",
+    "company_url": "https://www.screener.in/company/544670/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3afd4537-72e6-4bf9-b026-b1905d51bc63.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "17:00",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-0d773199-85bd-4a6c-8ada-6b90ffb6c938-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Arkade",
+    "company_url": "https://www.screener.in/company/ARKADE/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Investor Meet to be held on December 09, 2026",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d773199-85bd-4a6c-8ada-6b90ffb6c938.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-09",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Orion V Investor Conference, hosted by Centrum Broking Limited",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8a5aaaa6-59fb-4dfe-8396-327b505d3a04-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Tube Investments",
+    "company_url": "https://www.screener.in/company/TIINDIA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Analyst/Investor Meet One-on-one analyst/investor meeting scheduled on",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a5aaaa6-59fb-4dfe-8396-327b505d3a04.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": "17:45",
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8031a0c4-bd03-4ca3-b029-fe6e79b060cf-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Amara Raja Ener.",
+    "company_url": "https://www.screener.in/company/ARE&M/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Analyst Meeting intimation Analyst/investor calls scheduled Dec 10, 11",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8031a0c4-bd03-4ca3-b029-fe6e79b060cf.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Haitong Securities India Private Ltd.",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Eternalis Capital Trust",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-16",
+        "event_time": "15:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Securities Pvt. Ltd.",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-c0f9dc7b-c581-4373-abf7-27091e1b3830-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Amara Raja Ener.",
+    "company_url": "https://www.screener.in/company/ARE&M/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investor meeting intimation Analyst/investor calls with Haitong",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c0f9dc7b-c581-4373-abf7-27091e1b3830.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "10:00",
+        "event_type": "Analyst Meet",
+        "mode": "Virtual",
+        "counterparty": "Haitong Securities India Private Ltd.",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "11:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Eternalis Capital Trust",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-16",
+        "event_time": "15:00",
+        "event_type": "Analyst Meet",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Securities Pvt. Ltd.",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-7124b44c-42dd-4a3d-b747-d36c60af87f0-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Inv.& Prec.Cast.",
+    "company_url": "https://www.screener.in/company/INVPRECQ/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investor Meeting Intimation CFO Jainam Tamboli to meet analysts",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7124b44c-42dd-4a3d-b747-d36c60af87f0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-09",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Chemnine LLP",
+        "venue": "Bhavnagar"
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Finterest Capital Research Pvt Ltd",
+        "venue": "Bhavnagar"
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": "15:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "NV Alpha Fund Management",
+        "venue": "Bhavnagar"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "White oak capital",
+        "venue": "Bhavnagar"
+      },
+      {
+        "event_date": "2026-12-12",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Molecule Ventures LLP",
+        "venue": "Bhavnagar"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-343f81f0-c21c-4e4b-b3a8-639cf55749b2-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Amara Raja Ener.",
+    "company_url": "https://www.screener.in/company/ARE&M/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Analyst meeting intimation Virtual analyst/investor meetings on Dec 10",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=343f81f0-c21c-4e4b-b3a8-639cf55749b2.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "10:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Haitong Securities India Private Ltd.",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": "11:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Eternalis Capital Trust",
+        "venue": null
+      },
+      {
+        "event_date": "2026-12-16",
+        "event_time": "15:00",
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Goldman Sachs India Securities Pvt. Ltd.",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d51d4e2c-98ec-449c-9f76-3bcca4936250-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Uflex",
+    "company_url": "https://www.screener.in/company/UFLEX/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investor Presentation",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d51d4e2c-98ec-449c-9f76-3bcca4936250.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": null,
+        "counterparty": "Centrum Broking's Orion V: From Opportunity to Leadership Conference",
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-09",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-33dceeb0-3edc-4301-9cb0-7f1aa71f00e3-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Gravita India",
+    "company_url": "https://www.screener.in/company/GRAVITA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Company. We wish to inform you that the Company's executives participated in the Institutional Investor's Meeting (Various Investors) dated 07th",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33dceeb0-3edc-4301-9cb0-7f1aa71f00e3.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": null,
+        "counterparty": "Various Investors",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-fe4f4db3-0c2d-4191-b48f-8a824c6d4230-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Titan Company",
+    "company_url": "https://www.screener.in/company/TITAN/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Analyst / Institutional Investor Meeting Titan to meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fe4f4db3-0c2d-4191-b48f-8a824c6d4230.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "10:30",
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Hudson Bay Capital Management",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-d308c37c-7c3e-42a3-a69e-ee17e7834839-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "AGI Greenpac",
+    "company_url": "https://www.screener.in/company/AGI/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation regarding investor meet AGI Greenpac to meet Acacia Partners",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d308c37c-7c3e-42a3-a69e-ee17e7834839.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": "Acacia Partners LP",
+        "venue": "Gurugram"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-3298efea-b148-4c38-ab57-313b92dd1bc7-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Azad Engineering",
+    "company_url": "https://www.screener.in/company/AZAD/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investors Meeting Azad Engineering to hold analyst/institutional",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3298efea-b148-4c38-ab57-313b92dd1bc7.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "12:00",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Hyderabad"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-2d9051e9-b3c2-4b02-9d68-08d814ad8058-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Interarch Build.",
+    "company_url": "https://www.screener.in/company/INTERARCH/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Listing Obligations and Disclosure Requirements), Regulations 2015 for Athivaram Plant visit at Andhra Pradesh. Investor/analyst plant visit at",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2d9051e9-b3c2-4b02-9d68-08d814ad8058.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-14",
+        "event_time": null,
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Athivaram, Andhra Pradesh"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-483b226b-7b36-49b7-b7c3-9b3805c7ede8-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Centrum Capital",
+    "company_url": "https://www.screener.in/company/CENTRUM/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Please find attached investor presentation",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=483b226b-7b36-49b7-b7c3-9b3805c7ede8.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "11:00",
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "Orion V Investor Conference",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-5d179308-0da8-4c64-9e79-0e4be85ce8d8-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Emmforce Auto.",
+    "company_url": "https://www.screener.in/company/544166/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Submission of recording of Analyst meet",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d179308-0da8-4c64-9e79-0e4be85ce8d8.pdf",
+    "events": []
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-262ae4b5-8e67-4741-95a5-ea1d8a35bccc-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "TTK Prestige",
+    "company_url": "https://www.screener.in/company/TTKPRESTIG/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome Meeting conducted with Institutional Investors / Analysts held on December",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=262ae4b5-8e67-4741-95a5-ea1d8a35bccc.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": null,
+        "event_type": "Analyst Meet",
+        "mode": "Virtual",
+        "counterparty": "ICICI Securities Limited",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-8f1c3136-ffbf-497f-88ea-cbb3021052c5-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "3M India",
+    "company_url": "https://www.screener.in/company/3MINDIA/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Group Call with Investors/Analyst hosted by ICICI Securities Limited",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f1c3136-ffbf-497f-88ea-cbb3021052c5.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": "17:00",
+        "event_type": "Group Meeting",
+        "mode": "Virtual",
+        "counterparty": "ICICI Securities Limited",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-0d6ed4ca-4c59-476f-90a1-2c505cb2ae4a-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Dhruv Consultanc",
+    "company_url": "https://www.screener.in/company/DHRUV/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Analyst cum investor meet (in general) Dhruv Consultancy to hold",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d6ed4ca-4c59-476f-90a1-2c505cb2ae4a.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-15",
+        "event_time": "16:30",
+        "event_type": "Group Meeting",
+        "mode": "Virtual",
+        "counterparty": "Investors/analysts (in general)",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-6b46b182-8f82-408e-b491-372dc9d88639-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Manika Plastech",
+    "company_url": "https://www.screener.in/company/MANIKA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Analyst / Institutional Investor Meeting Investor/analyst",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6b46b182-8f82-408e-b491-372dc9d88639.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "Investor Meet",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Mumbai"
+      },
+      {
+        "event_date": "2026-12-12",
+        "event_time": null,
+        "event_type": "Conference",
+        "mode": "In-person",
+        "counterparty": "India Emerging Leaders Corporate Summit 2026",
+        "venue": "Mumbai"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-9d4cd7b9-6c2d-4427-afe5-61047617ffd0-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Arihant Super.",
+    "company_url": "https://www.screener.in/company/ARIHANTSUP/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investor / Analyst Meeting. Investor/analyst site visit and group",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9d4cd7b9-6c2d-4427-afe5-61047617ffd0.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "10:00",
+        "event_type": "Plant Visit",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-c3e71f58-ad02-40e5-a5ee-f1ff7a7de144-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Chemplast Sanmar",
+    "company_url": "https://www.screener.in/company/CHEMPLASTS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investor Presentation Chemplast Sanmar to divest commodity business for ₹800 cr",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3e71f58-ad02-40e5-a5ee-f1ff7a7de144.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": "18:00",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-190e4bf1-7adc-4b38-8885-acaf351cbb5b-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Fortis Health.",
+    "company_url": "https://www.screener.in/company/FORTIS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Investor Presentation Announcement under Regulation 30 (LODR)-Investor Presentation Investor Presentation is attached Fortis to acquire 99.2% Gleneagles India via share",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=190e4bf1-7adc-4b38-8885-acaf351cbb5b.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "11:00",
+        "event_type": "Conference",
+        "mode": "Virtual",
+        "counterparty": "Fortis Healthcare Ltd. Conference Call",
+        "venue": "Virtual"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-20775ebf-f849-45fe-a1dc-3cf36c90245c-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Glass Wall Syst.",
+    "company_url": "https://www.screener.in/company/GLASSWALL/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/ Institutional Investor meetings under",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20775ebf-f849-45fe-a1dc-3cf36c90245c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "10:00",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Vile-Bhagad, Maharashtra"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ec8397b4-963e-437f-9a90-f8995003faee-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Fortis Health.",
+    "company_url": "https://www.screener.in/company/FORTIS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Attached the schedule of Investor Conference Call along with Investor",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ec8397b4-963e-437f-9a90-f8995003faee.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-08",
+        "event_time": "11:00",
+        "event_type": "Investor Meet",
+        "mode": "Virtual",
+        "counterparty": "Fortis Healthcare Ltd. Conference Call Invite",
+        "venue": "Virtual"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-f1219d8c-9733-4cfc-b06e-d98ec67e8148-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Chemplast Sanmar",
+    "company_url": "https://www.screener.in/company/CHEMPLASTS/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Investors call invite Chemplast Sanmar to divest commodity business for",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f1219d8c-9733-4cfc-b06e-d98ec67e8148.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-07",
+        "event_time": "18:00",
+        "event_type": "Earnings Call",
+        "mode": "Virtual",
+        "counterparty": null,
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-ab7ac424-963b-4640-9255-6228f3051946-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Tata Power Co.",
+    "company_url": "https://www.screener.in/company/TATAPOWER/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Analyst/Institutinal Investor meet Investor",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab7ac424-963b-4640-9255-6228f3051946.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-10",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "Raigad, Maharashtra"
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-1006f108-69b7-42d0-81ee-41ab7fada93c-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "ICRA",
+    "company_url": "https://www.screener.in/company/ICRA/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Schedule of Analyst/Institutional Investor Meeting ICRA schedules one",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1006f108-69b7-42d0-81ee-41ab7fada93c.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": "Virtual",
+        "counterparty": "Club Millionaire Financial Services",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-f18c0552-e056-4c67-9999-8612ef60bb08-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Trent",
+    "company_url": "https://www.screener.in/company/TRENT/consolidated/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of schedule of Analyst / Institutional Investors Meeting",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f18c0552-e056-4c67-9999-8612ef60bb08.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-18",
+        "event_time": null,
+        "event_type": "One-on-One",
+        "mode": null,
+        "counterparty": "Aditya Birla Capital",
+        "venue": null
+      }
+    ]
+  },
+  "www-bseindia-com-stockinfo-annpdfopen-aspx-pname-960c7828-deb0-4335-b05f-67d9f27f5e03-pdf": {
+    "announced_at": "2026-12-07",
+    "company": "Zaggle Prepaid",
+    "company_url": "https://www.screener.in/company/ZAGGLE/",
+    "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Investor/ Analyst Meet Zaggle to hold group",
+    "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=960c7828-deb0-4335-b05f-67d9f27f5e03.pdf",
+    "events": [
+      {
+        "event_date": "2026-12-11",
+        "event_time": "09:30",
+        "event_type": "Group Meeting",
+        "mode": "In-person",
+        "counterparty": null,
+        "venue": "BKC, Mumbai"
       }
     ]
   }
