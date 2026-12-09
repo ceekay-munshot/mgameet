@@ -13430,5 +13430,13 @@
     "industry": "Industrial Products",
     "sub_industry": "Plastic Products - Industrial",
     "_tries": 1
+  },
+  "https://www.screener.in/company/SOTL/": {
+    "company": "Savita Oil Tech",
+    "ticker": "SOTL",
+    "sector": null,
+    "industry": "Petroleum Products",
+    "sub_industry": "Lubricants",
+    "_tries": 1
   }
 }
