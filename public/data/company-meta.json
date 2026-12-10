@@ -13438,5 +13438,13 @@
     "industry": "Petroleum Products",
     "sub_industry": "Lubricants",
     "_tries": 1
+  },
+  "https://www.screener.in/company/GRINDWELL/consolidated/": {
+    "company": "Grindwell Norton",
+    "ticker": "GRINDWELL",
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Abrasives & Bearings",
+    "_tries": 1
   }
 }
