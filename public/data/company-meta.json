@@ -13446,5 +13446,29 @@
     "industry": "Industrial Products",
     "sub_industry": "Abrasives & Bearings",
     "_tries": 1
+  },
+  "https://www.screener.in/company/545021/": {
+    "company": "Johnsoncab Electricals",
+    "ticker": null,
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Cables - Electricals",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MAHEPC/": {
+    "company": "Mahindra EPC",
+    "ticker": "MAHEPC",
+    "sector": null,
+    "industry": "Industrial Manufacturing",
+    "sub_industry": "Industrial Products",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MASTERTR/consolidated/": {
+    "company": "Master Trust",
+    "ticker": "MASTERTR",
+    "sector": null,
+    "industry": "Capital Markets",
+    "sub_industry": "Stockbroking & Allied",
+    "_tries": 1
   }
 }
