@@ -13470,5 +13470,29 @@
     "industry": "Capital Markets",
     "sub_industry": "Stockbroking & Allied",
     "_tries": 1
+  },
+  "https://www.screener.in/company/UNIONBANK/consolidated/": {
+    "company": "Union Bank (I)",
+    "ticker": "UNIONBANK",
+    "sector": null,
+    "industry": "Banks",
+    "sub_industry": "Public Sector Bank",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/544900/": {
+    "company": "Complete Sports and Management",
+    "ticker": null,
+    "sector": null,
+    "industry": "Leisure Services",
+    "sub_industry": "Amusement Parks/ Other Recreation",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/THANGAMAYL/": {
+    "company": "Thangamayil Jew.",
+    "ticker": "THANGAMAYL",
+    "sector": null,
+    "industry": "Consumer Durables",
+    "sub_industry": "Gems, Jewellery And Watches",
+    "_tries": 1
   }
 }
