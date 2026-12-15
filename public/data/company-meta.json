@@ -13494,5 +13494,53 @@
     "industry": "Consumer Durables",
     "sub_industry": "Gems, Jewellery And Watches",
     "_tries": 1
+  },
+  "https://www.screener.in/company/PIGL/": {
+    "company": "Power & Instrum.",
+    "ticker": "PIGL",
+    "sector": null,
+    "industry": "Electrical Equipment",
+    "sub_industry": "Other Electrical Equipment",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/BRIGHTOUTD/": {
+    "company": "Bright Outdoor",
+    "ticker": "BRIGHTOUTD",
+    "sector": null,
+    "industry": "Media",
+    "sub_industry": "Advertising & Media Agencies",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/ASAHIINDIA/consolidated/": {
+    "company": "Asahi India Glas",
+    "ticker": "ASAHIINDIA",
+    "sector": null,
+    "industry": "Auto Components",
+    "sub_industry": "Auto Components & Equipments",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/544073/": {
+    "company": "Manoj Ceramic",
+    "ticker": null,
+    "sector": null,
+    "industry": "Consumer Durables",
+    "sub_industry": "Ceramics",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/545007/consolidated/": {
+    "company": "Core4 Engineers",
+    "ticker": null,
+    "sector": null,
+    "industry": "Construction",
+    "sub_industry": "Civil Construction",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/MODISONLTD/consolidated/": {
+    "company": "Modison",
+    "ticker": "MODISONLTD",
+    "sector": null,
+    "industry": "Electrical Equipment",
+    "sub_industry": "Other Electrical Equipment",
+    "_tries": 1
   }
 }
