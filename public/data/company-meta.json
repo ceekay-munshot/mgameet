@@ -13542,5 +13542,13 @@
     "industry": "Electrical Equipment",
     "sub_industry": "Other Electrical Equipment",
     "_tries": 1
+  },
+  "https://www.screener.in/company/544656/consolidated/": {
+    "company": "HRS Aluglaze",
+    "ticker": null,
+    "sector": null,
+    "industry": "Industrial Manufacturing",
+    "sub_industry": "Industrial Products",
+    "_tries": 1
   }
 }
