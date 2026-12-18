@@ -13550,5 +13550,37 @@
     "industry": "Industrial Manufacturing",
     "sub_industry": "Industrial Products",
     "_tries": 1
+  },
+  "https://www.screener.in/company/SWARA/consolidated/": {
+    "company": "Swara Baby Produts",
+    "ticker": "SWARA",
+    "sector": null,
+    "industry": "Personal Products",
+    "sub_industry": "Personal Care",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/TRAVELPLUS/": {
+    "company": "Travelstack Tech",
+    "ticker": "TRAVELPLUS",
+    "sector": null,
+    "industry": "Leisure Services",
+    "sub_industry": "Tour, Travel Related Services",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/543939/": {
+    "company": "Kaka Industries",
+    "ticker": null,
+    "sector": null,
+    "industry": "Industrial Products",
+    "sub_industry": "Plastic Products - Industrial",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/HAL/consolidated/": {
+    "company": "Hind.Aeronautics",
+    "ticker": "HAL",
+    "sector": null,
+    "industry": "Aerospace & Defense",
+    "sub_industry": null,
+    "_tries": 1
   }
 }
