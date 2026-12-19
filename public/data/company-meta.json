@@ -13582,5 +13582,29 @@
     "industry": "Aerospace & Defense",
     "sub_industry": null,
     "_tries": 1
+  },
+  "https://www.screener.in/company/RKSWAMY/consolidated/": {
+    "company": "R K Swamy",
+    "ticker": "RKSWAMY",
+    "sector": null,
+    "industry": "Media",
+    "sub_industry": "Advertising & Media Agencies",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/BLUEDART/consolidated/": {
+    "company": "Blue Dart Expres",
+    "ticker": "BLUEDART",
+    "sector": null,
+    "industry": "Transport Services",
+    "sub_industry": "Logistics Solution Provider",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/KABRAEXTRU/consolidated/": {
+    "company": "Kabra Extrusion",
+    "ticker": "KABRAEXTRU",
+    "sector": null,
+    "industry": "Industrial Manufacturing",
+    "sub_industry": "Industrial Products",
+    "_tries": 1
   }
 }
