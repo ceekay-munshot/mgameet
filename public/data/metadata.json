@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T06:57:57.644Z",
-  "total_upcoming": 140,
-  "today_count": 4,
-  "week_count": 134,
-  "companies": 97,
+  "updated_at": "2026-12-20T07:02:28.314Z",
+  "total_upcoming": 144,
+  "today_count": 0,
+  "week_count": 138,
+  "companies": 101,
   "types": {
-    "Group Meeting": 30,
-    "One-on-One": 72,
     "Analyst Meet": 11,
+    "Group Meeting": 31,
     "Plant Visit": 11,
-    "Investor Meet": 9,
+    "One-on-One": 73,
+    "Investor Meet": 10,
+    "Earnings Call": 6,
     "Conference": 1,
-    "Earnings Call": 5,
     "Investor Day": 1
   }
 }
