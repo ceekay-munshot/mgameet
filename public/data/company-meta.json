@@ -13606,5 +13606,21 @@
     "industry": "Industrial Manufacturing",
     "sub_industry": "Industrial Products",
     "_tries": 1
+  },
+  "https://www.screener.in/company/545010/consolidated/": {
+    "company": "Wiscon Industries",
+    "ticker": null,
+    "sector": null,
+    "industry": "Consumer Durables",
+    "sub_industry": "Consumer Electronics",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/INTEGRIS/consolidated/": {
+    "company": "Integris Medtech",
+    "ticker": "INTEGRIS",
+    "sector": null,
+    "industry": "Healthcare Equipment & Supplies",
+    "sub_industry": "Medical Equipment & Supplies",
+    "_tries": 1
   }
 }
