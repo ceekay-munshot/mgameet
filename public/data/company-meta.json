@@ -13622,5 +13622,21 @@
     "industry": "Healthcare Equipment & Supplies",
     "sub_industry": "Medical Equipment & Supplies",
     "_tries": 1
+  },
+  "https://www.screener.in/company/544948/": {
+    "company": "Unitec Fibres",
+    "ticker": null,
+    "sector": null,
+    "industry": "Textiles & Apparels",
+    "sub_industry": "Other Textile Products",
+    "_tries": 1
+  },
+  "https://www.screener.in/company/IZMO/consolidated/": {
+    "company": "IZMO",
+    "ticker": "IZMO",
+    "sector": null,
+    "industry": "IT - Services",
+    "sub_industry": "IT Enabled Services",
+    "_tries": 1
   }
 }
