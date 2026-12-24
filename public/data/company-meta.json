@@ -13638,5 +13638,13 @@
     "industry": "IT - Services",
     "sub_industry": "IT Enabled Services",
     "_tries": 1
+  },
+  "https://www.screener.in/company/MATANGI/consolidated/": {
+    "company": "Matangi Rubber",
+    "ticker": "MATANGI",
+    "sector": null,
+    "industry": "Auto Components",
+    "sub_industry": "Tyres & Rubber Products",
+    "_tries": 1
   }
 }
