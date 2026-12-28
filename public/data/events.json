@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T07:44:18.189Z",
+  "generated_at": "2026-12-28T08:48:43.115Z",
   "backfill_days": 15,
-  "count": 64,
+  "count": 66,
   "events": [
     {
       "id": "fineotex-chem-2026-12-28-group-meeting-sapphire-capital",
@@ -745,6 +745,25 @@
       "first_seen": "2026-12-24T07:52:33.852Z"
     },
     {
+      "id": "poly-medicure-2026-12-30-one-on-one-bain-capital",
+      "company": "Poly Medicure",
+      "company_url": "https://www.screener.in/company/POLYMED/consolidated/",
+      "ticker": "POLYMED",
+      "sector": "Healthcare",
+      "industry": "Healthcare Equipment & Supplies",
+      "sub_industry": "Medical Equipment & Supplies",
+      "event_type": "One-on-One",
+      "event_date": "2026-12-30",
+      "event_time": "11:00",
+      "mode": "In-person",
+      "counterparty": "BAIN Capital",
+      "venue": "Registered Office - 232-B, 3rd Floor, Okhla Industrial Estate, Phase-III, New Delhi-110 020",
+      "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 3h ago Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find enclosed Intimation of Schedule of Investor's Meet under",
+      "announced_at": "2026-12-28",
+      "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b9d6f39-0f90-4aff-8c34-d42966fbcea1.pdf",
+      "first_seen": "2026-12-28T08:48:43.115Z"
+    },
+    {
       "id": "poojaa-precision-engg-2026-12-30-one-on-one-burman-capital",
       "company": "Poojaa Precision Engg.",
       "company_url": "https://www.screener.in/company/544844/",
@@ -1123,6 +1142,25 @@
       "announced_at": "2026-12-25",
       "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=60aa0646-79c5-4789-bbab-66c2d5a1f6b3.pdf",
       "first_seen": "2026-12-26T07:47:38.822Z"
+    },
+    {
+      "id": "mahindra-logis-2027-01-25-earnings-call",
+      "company": "Mahindra Logis.",
+      "company_url": "https://www.screener.in/company/MAHLOG/consolidated/",
+      "ticker": "MAHLOG",
+      "sector": "Services",
+      "industry": "Transport Services",
+      "sub_industry": "Logistics Solution Provider",
+      "event_type": "Earnings Call",
+      "event_date": "2027-01-25",
+      "event_time": "17:30",
+      "mode": "Virtual",
+      "counterparty": null,
+      "venue": "Tele-conference",
+      "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1h ago applicable provisions of the SEBI Listing Regulations, we hereby inform about the schedule of Earnings Conference Call with Analysts/Institutional",
+      "announced_at": "2026-12-28",
+      "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=346cc569-b838-4101-8182-f3f5dd29b874.pdf",
+      "first_seen": "2026-12-28T08:48:43.115Z"
     },
     {
       "id": "cams-services-2027-01-27-earnings-call",
