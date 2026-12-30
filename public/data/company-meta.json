@@ -13646,5 +13646,13 @@
     "industry": "Auto Components",
     "sub_industry": "Tyres & Rubber Products",
     "_tries": 1
+  },
+  "https://www.screener.in/company/MILEGEARS/": {
+    "company": "Milestone Gears",
+    "ticker": "MILEGEARS",
+    "sector": null,
+    "industry": "Auto Components",
+    "sub_industry": "Auto Components & Equipments",
+    "_tries": 1
   }
 }
