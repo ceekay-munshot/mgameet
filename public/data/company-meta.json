@@ -13654,5 +13654,13 @@
     "industry": "Auto Components",
     "sub_industry": "Auto Components & Equipments",
     "_tries": 1
+  },
+  "https://www.screener.in/company/TIPSFILMS/": {
+    "company": "Tips Films",
+    "ticker": "TIPSFILMS",
+    "sector": null,
+    "industry": "Entertainment",
+    "sub_industry": "Film Production, Distribution & Exhibition",
+    "_tries": 1
   }
 }
