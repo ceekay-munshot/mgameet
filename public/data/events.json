@@ -1,27 +1,8 @@
 {
-  "generated_at": "2027-01-01T08:53:50.576Z",
+  "generated_at": "2027-01-02T08:24:56.956Z",
   "backfill_days": 15,
-  "count": 47,
+  "count": 48,
   "events": [
-    {
-      "id": "vishnu-chemicals-2027-01-01-one-on-one",
-      "company": "Vishnu Chemicals",
-      "company_url": "https://www.screener.in/company/VISHNU/consolidated/",
-      "ticker": "VISHNU",
-      "sector": "Chemicals",
-      "industry": "Chemicals & Petrochemicals",
-      "sub_industry": "Specialty Chemicals",
-      "event_type": "One-on-One",
-      "event_date": "2027-01-01",
-      "event_time": "12:00",
-      "mode": "Virtual",
-      "counterparty": null,
-      "venue": null,
-      "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation - Analyst/Institutional Investor Meeting - Disclosure",
-      "announced_at": "2026-12-28",
-      "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d712b385-002f-4214-befa-e247f968a095.pdf",
-      "first_seen": "2026-12-29T08:49:16.242Z"
-    },
     {
       "id": "nanta-tech-2027-01-02-analyst-meet",
       "company": "Nanta Tech",
@@ -517,6 +498,25 @@
       "first_seen": "2027-01-01T08:53:50.576Z"
     },
     {
+      "id": "anand-rathi-wea-2027-01-08-earnings-call",
+      "company": "Anand Rathi Wea.",
+      "company_url": "https://www.screener.in/company/ANANDRATHI/",
+      "ticker": "ANANDRATHI",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "sub_industry": "Financial Products Distributor",
+      "event_type": "Earnings Call",
+      "event_date": "2027-01-08",
+      "event_time": "14:00",
+      "mode": "Virtual",
+      "counterparty": null,
+      "venue": null,
+      "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Intimation of Schedule of Q3 & 9M FY27 Earnings Conference Call for",
+      "announced_at": "2027-01-01",
+      "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97977295-8693-4604-973e-2b46e517dbfb.pdf",
+      "first_seen": "2027-01-02T08:24:56.956Z"
+    },
+    {
       "id": "deep-industries-2027-01-08-group-meeting",
       "company": "Deep Industries",
       "company_url": "https://www.screener.in/company/DEEPINDS/consolidated/",
@@ -629,6 +629,25 @@
       "announced_at": "2026-12-30",
       "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd4a35b4-f0c6-4478-8fb4-131e9bff5399.pdf",
       "first_seen": "2026-12-31T08:33:51.521Z"
+    },
+    {
+      "id": "icici-life-insurance-2027-01-13-earnings-call",
+      "company": "ICICI Life Insurance",
+      "company_url": "https://www.screener.in/company/ICICILIFE/",
+      "ticker": "ICICILIFE",
+      "sector": "Financial Services",
+      "industry": "Insurance",
+      "sub_industry": "Life Insurance",
+      "event_type": "Earnings Call",
+      "event_date": "2027-01-13",
+      "event_time": "15:30",
+      "mode": "Virtual",
+      "counterparty": null,
+      "venue": null,
+      "heading": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation Please find enclosed schedule of earnings conference call for 9M-FY2027",
+      "announced_at": "2027-01-01",
+      "pdf_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7bd699f9-26f8-47a2-a068-fb9302494761.pdf",
+      "first_seen": "2027-01-02T08:24:56.956Z"
     },
     {
       "id": "kross-ltd-2027-01-13-plant-visit-share-india-securities-limited",
